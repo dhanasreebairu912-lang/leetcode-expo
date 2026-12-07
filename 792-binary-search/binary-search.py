@@ -7,11 +7,12 @@ class Solution(object):
         """
         l=0;h=len(nums)-1
         while l<=h:
-            mid=(l+h)//2
-            if nums[mid]==target:
-                return mid
-            elif nums[mid]<target:
-                l=mid+1
+            m=(l+h)//2
+            if nums[m]==target:
+                return m
+            elif nums[m]>target:
+                h=m-1
             else:
-                h=mid-1
+                l=m+1
         return -1
+        
